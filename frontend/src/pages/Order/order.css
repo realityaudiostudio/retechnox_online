@@ -1,0 +1,204 @@
+/* Container Background */
+.order-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #e8e4df; /* Matches the off-white background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-container {
+  background-color: #ffffff;
+  width: 340px;
+  border-radius: 6px;
+  padding: 30px 25px 0 25px; /* Bottom padding removed for illustration */
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+/* Header & Close Button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: #c0c0c0;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.header-title {
+  color: #4a4a4a;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.header-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 60%;
+  height: 3px;
+  background-color: #fbd341; /* Yellow underline */
+}
+
+/* Timeline Layout */
+.timeline {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+/* Dashed connecting line */
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px; /* Centers the line with the icons */
+  height: calc(100% - 50px);
+  border-left: 2px dotted #e0e0e0;
+  z-index: 1;
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 35px;
+  position: relative;
+  z-index: 2; /* Keeps icons above the dashed line */
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Icons */
+.icon-wrapper {
+  width: 22px;
+  height: 22px;
+  margin-right: 20px;
+  background-color: #ffffff; /* Blocks the dashed line behind it */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.check-icon {
+  background-color: #ef7879; /* Pinkish red */
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.circle-icon {
+  border: 2px solid #ef7879;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  background-color: white;
+}
+
+/* Content Typography */
+.content {
+  margin-top: 1px;
+}
+
+.content h3 {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+  color: #4a4a4a;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.content p {
+  margin: 0;
+  font-size: 13px;
+  color: #b3b3b3;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.clock-icon {
+  font-size: 14px;
+}
+
+.badge {
+  background-color: #fbd341;
+  color: #ffffff;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-left: 12px;
+  font-weight: 600;
+}
+
+/* Button */
+.confirm-btn {
+  background-color: #ef7879;
+  color: white;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.2s ease;
+}
+
+.confirm-btn:hover {
+  background-color: #e56868;
+}
+
+/* Illustration Area Placeholder */
+.illustration-area {
+  height: 120px;
+  margin: 0 -25px; /* Pull to the edges of the container */
+  position: relative;
+  background: linear-gradient(to bottom, #ffffff, #f7f7f7);
+  border-top: 1px solid #f0f0f0;
+}
+
+.city-bg {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  height: 80px;
+  background-image: repeating-linear-gradient(90deg, #f0f0f0 0px, #f0f0f0 20px, transparent 20px, transparent 40px);
+  opacity: 0.5;
+  clip-path: polygon(0 100%, 0 60%, 10% 40%, 20% 60%, 30% 30%, 50% 50%, 70% 20%, 80% 50%, 90% 10%, 100% 40%, 100% 100%);
+}
+
+.illustration-elements {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  font-size: 60px;
+}
+
+.truck {
+  font-size: 50px;
+  transform: scaleX(-1); /* Flips the truck to face right */
+}

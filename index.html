@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Bite</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fff6e5,#ffe4e1);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    padding:30px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:800;
+    color:#ff5722;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff5722;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:50px 8%;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    line-height:1.1;
+    color:#222;
+}
+
+.hero-text span{
+    color:#ff5722;
+}
+
+.hero-text p{
+    margin-top:20px;
+    color:#666;
+    font-size:1.1rem;
+}
+
+.search-box{
+    margin-top:30px;
+    display:flex;
+    background:white;
+    padding:10px;
+    border-radius:60px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:10px 20px;
+    font-size:1rem;
+}
+
+.search-box button{
+    border:none;
+    background:#ff5722;
+    color:white;
+    padding:14px 25px;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.search-box button:hover{
+    transform:scale(1.05);
+}
+
+/* ================= SVG ILLUSTRATION ================= */
+
+.hero-svg{
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* ================= FOOD SECTION ================= */
+
+.section-title{
+    text-align:center;
+    margin-top:30px;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#333;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    padding:0 8% 80px;
+}
+
+.card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#777;
+    margin-bottom:15px;
+}
+
+.card-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price{
+    color:#ff5722;
+    font-size:1.3rem;
+    font-weight:bold;
+}
+
+.order-btn{
+    border:none;
+    background:#ff5722;
+    color:white;
+    padding:10px 18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.order-btn:hover{
+    transform:scale(1.08);
+}
+
+/* ================= FLOATING DECORATIONS ================= */
+
+.bubble{
+    position:fixed;
+    z-index:-1;
+    animation:move 15s linear infinite;
+    opacity:.15;
+}
+
+.b1{
+    left:10%;
+    top:20%;
+}
+
+.b2{
+    right:10%;
+    top:50%;
+}
+
+.b3{
+    left:50%;
+    bottom:10%;
+}
+
+@keyframes move{
+    0%{
+        transform:translateY(0) rotate(0deg);
+    }
+    50%{
+        transform:translateY(-40px) rotate(180deg);
+    }
+    100%{
+        transform:translateY(0) rotate(360deg);
+    }
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#bbb;
+}
+
+@media(max-width:900px){
+
+    .hero{
+        text-align:center;
+        justify-content:center;
+    }
+
+    .hero-text h1{
+        font-size:3rem;
+    }
+
+    nav{
+        display:none;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Floating SVGs -->
+
+<svg class="bubble b1" width="100" height="100">
+    <circle cx="50" cy="50" r="40" fill="#ff5722"/>
+</svg>
+
+<svg class="bubble b2" width="120" height="120">
+    <rect width="80" height="80" x="20" y="20" rx="20" fill="#ffc107"/>
+</svg>
+
+<svg class="bubble b3" width="100" height="100">
+    <polygon points="50,0 100,100 0,100" fill="#4caf50"/>
+</svg>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">🍔 Quick Bite</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1 id="title">
+            Good Morning User
+        </h1>
+
+        <p>
+            Fresh meals delivered to your doorstep.
+            Explore delicious burgers, pizzas and desserts.
+        </p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search delicious food...">
+            <button onclick="order()">Search</button>
+        </div>
+
+    </div>
+
+    <div class="hero-svg">
+
+        <svg width="350" height="350" viewBox="0 0 350 350">
+
+            <circle cx="175" cy="175" r="150" fill="#ffe0b2"/>
+
+            <!-- Burger -->
+            <ellipse cx="175" cy="130" rx="90" ry="35" fill="#ffb74d"/>
+
+            <rect x="90" y="145" width="170" height="25" fill="#4caf50"/>
+
+            <rect x="90" y="170" width="170" height="20" fill="#d84315"/>
+
+            <ellipse cx="175" cy="210" rx="90" ry="30" fill="#ff9800"/>
+
+        </svg>
+
+    </div>
+
+</section>
+
+<!-- FOOD CARDS -->
+
+<h2 class="section-title">
+    Popular Foods
+</h2>
+
+<section class="cards">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="">
+        <div class="card-content">
+            <h3>Classic Burger</h3>
+            <p>Juicy beef patty with fresh vegetables.</p>
+            
+            <div class="card-bottom">
+                <span class="price">₹199</span>
+                <button onclick="order()" class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="">
+        <div class="card-content">
+            <h3>Cheese Pizza</h3>
+            <p>Loaded with cheese and tasty toppings.</p>
+
+            <div class="card-bottom">
+                <span class="price">₹299</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800" alt="">
+        <div class="card-content">
+            <h3>Milk Shake</h3>
+            <p>Creamy chocolate milkshake with ice cream.</p>
+
+            <div class="card-bottom">
+                <span class="price">₹149</span>
+                <button class="order-btn">Order</button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>🍔 Quick Bite</h3>
+
+    <p>
+        Delivering happiness one bite at a time.
+    </p>
+
+    <br>
+
+    <p>
+        © 2026 Quick Bite. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+<script>
+    function order(){
+        //alert();
+        //document.getElementById("title").innerText = "Good Afternoon User";
+        if((document.getElementById("title").innerText) == "Good Morning User")
+    {
+        document.getElementById("title").innerText = "Good Afternoon User";
+        console.log("The Change is " + document.getElementById("title").innerText);
+    }
+    else
+    {
+        document.getElementById("title").innerText = "Good Morning User";
+        console.log("The Change is " + document.getElementById("title").innerText);
+    }
+    }
+</script>
+</html>

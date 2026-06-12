@@ -1,0 +1,103 @@
+.header
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 20px;
+}
+.header h1{
+    color:#76481D;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+}
+.icons
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.homey
+{
+    background-color: #FBF9EB;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    font-family: "Nunito", sans-serif;
+}
+.banner
+{
+    background-color: #F0E198;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    border-radius: 16px;
+}
+.ban-det h1
+{
+    color: #3B1F0D;
+    font-weight: bold;
+    font-size: 24px;
+    margin: 0;
+}
+.ban-det p{
+    color:#3B1F0D;
+    font-weight: normal;
+    font-size: 14px;
+    margin: 0;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+.ban-det button
+{
+    background-color: #653C1E;
+    border: none;
+    border-radius: 8px;
+    color: #FBF9EB;
+    font-weight: normal;
+    font-size: 14px;
+    padding: 10px;
+}
+.ord
+{
+    color: #653C1E;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0;
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.crd
+{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left:20px ;
+    width: 95%;
+    overflow-x: scroll;
+    padding-bottom:40px ;
+}
+
+.no-scrollbar {
+  /* Hide scrollbar for Chrome, Safari, and Opera */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge, and Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+  
+  /* Ensure the element remains scrollable */
+  overflow-x: scroll;
+}

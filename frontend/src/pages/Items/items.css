@@ -1,0 +1,132 @@
+/* Container styling simulating the mobile screen */
+.item-ind {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px; /* Constrains width to look like a mobile screen */
+  height: 850px; /* Typical mobile screen height */
+  margin: 0 auto;
+  background-color: #f8f6eb; /* The off-white/cream background for the bottom half */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  position: relative;
+}
+
+/* Top section with the pale yellow background */
+.big-image {
+  background-color: #f2eacc; /* The pale yellow top background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px 50px; /* Ample space above and below the burger */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.big-image img {
+  max-width: 90%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Header section containing title and price */
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px 10px;
+  position: relative;
+}
+
+/* The small horizontal line above the title */
+.item-header::before {
+  content: "";
+  position: absolute;
+  top: 15px; /* Positions it slightly above the text */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 1px;
+  background-color: #795d46; 
+}
+
+.item-header h1 {
+  font-size: 26px;
+  margin: 0;
+  color: #5b3c21; /* Dark brown text */
+  font-weight: 600;
+}
+
+/* Price tag styling */
+.rupee {
+  background-color: #dfbf68; /* Golden yellow */
+  padding: 8px 18px;
+  border-radius: 10px;
+}
+
+.rupee p {
+  margin: 0;
+  font-weight: 600;
+  color: #4a3319;
+  font-size: 15px;
+}
+
+/* Description paragraph */
+.about {
+  padding: 0 20px;
+  font-size: 13px;
+  color: #3b2818;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+/* Bottom bar for quantity and buy button */
+.final {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: absolute;
+  bottom: 20px; /* Pins it to the bottom of the container */
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+}
+
+/* Quantity selector container (first child div of .final) */
+.final > div:first-child {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 25px;
+  padding: 6px 15px;
+}
+
+/* Quantity selector buttons (+ / -) */
+.final > div:first-child button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 400;
+  color: #1a1631;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+/* Quantity selector number */
+.final > div:first-child p {
+  margin: 0 15px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1631;
+}
+
+/* Buy Now button container and button */
+.buynow button {
+  background-color: #dfbf68; /* Golden yellow */
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #4a3319;
+  cursor: pointer;
+}
